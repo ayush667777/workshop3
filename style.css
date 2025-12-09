@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f6f6f6;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    font-weight: 600;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+input, button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    font-size: 15px;
+    border-radius: 5px;
+}
+
+input {
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+#search-input {
+    max-width: 500px;
+    margin: 15px auto 25px;
+    display: block;
+}
+
+#movie-list {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.movie-item {
+    background: white;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.movie-item p {
+    margin: 0;
+}
+
+.movie-item button {
+    width: auto;
+    padding: 6px 10px;
+    margin-left: 6px;
+    background: #e0e0e0;
+    color: #333;
+}
+
+.movie-item button:hover {
+    background: #c8c8c8;
+}
+
+.movie-item .delete-btn {
+    background: #ff4d4d;
+    color: white;
+}
+
+.movie-item .delete-btn:hover {
+    background: #d93636;
+}
